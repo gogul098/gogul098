@@ -2,7 +2,7 @@
 
 <a href="https://github.com/gogul098?tab=repositories">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-still.jpg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gogul098/gogul098/main/assets/banner-still.jpg">
     <img src="./assets/banner.webp" width="100%" alt="An oil painting in a carved gold frame: a boatman crosses a river at sunset, with a lamplit cottage on the bank. Gold lettering reads Gogulakrishnan, AI and Full-Stack Developer.">
   </picture>
 </a>
