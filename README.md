@@ -88,11 +88,6 @@ I like to test my work in the open and show the misses along with the hits.
 
 <p align="center">
 Have an idea, a question or a project in mind?<br>
-<a href="https://github.com/gogul098/gogul098/issues/new"><b>Leave me a letter</b></a> · <a href="https://github.com/gogul098"><b>Follow my work</b></a>
+<a href="mailto:gogulakrishnan.ai@gmail.com"><b>gogulakrishnan.ai@gmail.com</b></a><br>
+<a href="https://www.linkedin.com/in/g-gogulakrishnan-a9a725323/"><b>LinkedIn</b></a> · <a href="https://github.com/gogul098"><b>GitHub</b></a>
 </p>
-
-<!-- To add more ways to reach you, fill these in and move them above this comment:
-<p align="center">
-<a href="mailto:YOUR_EMAIL"><b>Email</b></a> · <a href="https://www.linkedin.com/in/YOUR_HANDLE"><b>LinkedIn</b></a>
-</p>
--->
