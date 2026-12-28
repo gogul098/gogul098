@@ -1,0 +1,17 @@
+{
+  "labels": {
+    "NVIDIA-NeMo/labs-OO-Agents": ["NVIDIA NEMO", "NVIDIA NeMo OO Agents"],
+    "docling-project/docling": ["DOCLING", "Docling"],
+    "vercel/turborepo": ["TURBOREPO", "Turborepo"]
+  },
+  "fixes": {
+    "NVIDIA-NeMo/labs-OO-Agents#877": "Search matches could point at the wrong line, so an edit could overwrite the wrong code",
+    "docling-project/docling#6193": "Headers and footers that LaTeX repeats on each page were read as table data",
+    "vercel/turborepo#15587": "Converting a project to npm or Yarn could leave it impossible to install",
+    "vercel/turborepo#15586": "Moving from Bun to pnpm skipped importing the lockfile, losing the locked versions",
+    "vercel/turborepo#15585": "A lint rule misread some environment variable names",
+    "vercel/turborepo#15584": "Bun projects using the newer text lockfile were not recognised"
+  },
+  "hide_repos": [],
+  "new_repos_since": "2026-12-28"
+}
